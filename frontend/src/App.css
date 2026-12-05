@@ -1,0 +1,183 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #101110;
+  color: #eeeae0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+/* Header */
+
+header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.eyebrow {
+  color: #a4a78a;
+  letter-spacing: 3px;
+  font-size: 11px;
+  margin-bottom: 14px;
+}
+
+header h1 {
+  font-size: clamp(38px, 8vw, 60px);
+  line-height: 1.1;
+  margin: 0 0 12px;
+  font-weight: 400;
+}
+
+header h1 span {
+  color: #c8a46a;
+}
+
+header p {
+  color: #85877e;
+  margin: 0;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* Connection status */
+
+.status {
+  margin: 0 0 24px;
+  color: #aaa;
+  font-size: 13px;
+  text-align: center;
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #d69b50;
+  border-radius: 50%;
+  margin-right: 9px;
+}
+
+.online {
+  background: #8caf83;
+}
+
+/* Input */
+
+.task-form {
+  display: flex;
+  gap: 12px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  background: #20221f;
+  color: white;
+  border: 1px solid #353831;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.task-form button {
+  cursor: pointer;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 18px;
+  background: #c8a46a;
+  color: #171711;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* Tasks */
+
+.task-section {
+  margin-top: 45px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-heading h2 {
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.section-heading span {
+  color: #aaa;
+  font-size: 13px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 4px;
+  border-bottom: 1px solid #30312c;
+}
+
+.task input {
+  accent-color: #c8a46a;
+  cursor: pointer;
+}
+
+.task span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #777;
+}
+
+.delete {
+  cursor: pointer;
+  background: transparent;
+  color: #d48a7a;
+  padding: 7px;
+}
+
+.empty {
+  padding: 30px 0;
+  color: #85877e;
+}
+
+/* Footer */
+
+footer {
+  margin-top: 70px;
+  font-size: 12px;
+  color: #85877e;
+  text-align: center;
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .container {
+    padding: 55px 18px;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+
+  .task-form button {
+    padding: 15px;
+  }
+}
